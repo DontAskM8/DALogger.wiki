@@ -9,3 +9,6 @@
 * magenta  
 * cyan  
 * white  
+
+To use custom color just choose from above and type it.  
+Example : `da.black`
