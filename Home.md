@@ -4,13 +4,13 @@
 
 # Methods
 ### status(text, color)
-> Status: Text  
+> Status: Text<
 Text is what you want it to output  
 Color is the color you want `Status: ` in.  
 Default: Green
 
 ### trade(text, color)
-> Trade: Text  
+> Trade: Text<
 Text is what you want it to output  
 Color is the color you want `Trade: ` in.  
 Default: Magenta
