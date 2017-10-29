@@ -3,7 +3,7 @@
 2. Go fancy
 
 # Methods
-> Color is optional. If not inputted, default value will be used
+Color is optional. If not inputted, default value will be used
 
 ### status(text, color)
 > Status: Text
