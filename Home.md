@@ -4,5 +4,5 @@
 
 # Methods
 ### status(text, color)
-Text is what you want it to output
+Text is what you want it to output  
 Color is the color you want `Status: ` in. Default: Green
